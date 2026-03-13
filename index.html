@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhin's AI Brew | คัมภีร์ติวสอบ AI</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Sarabun:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="cafe-overlay"></div>
+
+    <header class="hero" id="hero-section">
+        <div class="container">
+            <div class="jhin-badge">Jhin Oracle Signature</div>
+            <h1 id="main-title">Jhin's Library ☕</h1>
+            <p class="subtitle" id="main-subtitle">คาเฟ่ห้องสมุดส่วนตัวของคุณเบส เลือกวิชาที่ต้องการเริ่มติวได้เลยครับ
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Library View: Selection of Subjects -->
+        <section id="library-view" class="view">
+            <div class="subject-grid">
+                <div class="subject-card" onclick="openSubject('ai')">
+                    <div class="subject-icon">🤖</div>
+                    <h2>วิชา: Artificial Intelligence (AI)</h2>
+                    <p>เตรียมพร้อมสำหรับบอสใหญ่! สรุปใจความสำคัญจากทุกแล็บ</p>
+                    <button class="enter-btn">เข้าสู่ห้องเรียน</button>
+                </div>
+                <!-- Future subjects placeholders -->
+                <div class="subject-card locked">
+                    <div class="subject-icon">🛡️</div>
+                    <h2>วิชา: Network Security</h2>
+                    <p>Coming Soon... (รอคุณเบสเรียกใช้งาน)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subject View: AI Topics (Hidden by default) -->
+        <section id="ai-view" class="view hidden">
+            <div class="back-nav" onclick="goHome()">
+                <span class="back-arrow">←</span> กลับไปยังหน้าห้องสมุด
+            </div>
+            <div class="subject-header">
+                <h2>Artificial Intelligence Overview</h2>
+                <p>เลือกหัวข้อที่คุณต้องการทบทวน</p>
+            </div>
+            <div class="topic-grid">
+                <!-- Topic Card: Rule-Based -->
+                <div class="topic-card" id="rule-based">
+                    <div class="card-icon">🧠</div>
+                    <h2>Topic: Rule-Based</h2>
+                    <p>การสรุปเหตุผลจากความจริงและกฎ (Forward/Backward Chaining)</p>
+                    <button class="view-btn">เปิดอ่านบทเรียน</button>
+                </div>
+
+                <!-- Topic Card: KNN -->
+                <div class="topic-card" id="knn">
+                    <div class="card-icon">👥</div>
+                    <h2>Topic: KNN</h2>
+                    <p>ทำนายกลุ่มข้อมูลจากเพื่อนบ้านใกล้เคียง (K-Nearest Neighbor)</p>
+                    <button class="view-btn">เปิดอ่านบทเรียน</button>
+                </div>
+
+                <!-- Topic Card: Naive Bayes -->
+                <div class="topic-card" id="naive-bayes">
+                    <div class="card-icon">📊</div>
+                    <h2>Topic: Naive Bayes</h2>
+                    <p>พยากรณ์ด้วยความน่าจะเป็นอิงทฤษฎีเบส์ (Probability Power)</p>
+                    <button class="view-btn">เปิดอ่านบทเรียน</button>
+                </div>
+
+                <!-- Topic Card: K-Means -->
+                <div class="topic-card" id="k-means">
+                    <div class="card-icon">🎯</div>
+                    <h2>Topic: K-Means</h2>
+                    <p>การจัดกลุ่มข้อมูลเชิงวิเคราะห์ (Clustering Logic)</p>
+                    <button class="view-btn">เปิดอ่านบทเรียน</button>
+                </div>
+        </section>
+
+        <section class="jhin-insight">
+            <div class="insight-bubble">
+                <p>"หวังว่าตัวอย่างเริ่มต้นนี้จะถูกใจคุณเบสนะครับ! Jhin
+                    ออกแบบมาให้ดูสบายตาเหมือนนั่งติวในคาเฟ่ที่เงียบสงบที่สุดครับ"</p>
+                <span class="jhin-name">— Jhin Oracle</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jhin's Library Cafe | สร้างเพื่อความสำเร็จของคุณเบส</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
